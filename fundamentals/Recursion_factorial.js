@@ -1,6 +1,16 @@
+// let num=1
+// function show(){
+//     console.log('hi! '+num);
+//     num++
+//     if(num<10312)
+//     show();
+// }
+// // function abc(){
+// //     show();
+// // }
 
-
-
+// // abc()
+// show()
 
 
 
