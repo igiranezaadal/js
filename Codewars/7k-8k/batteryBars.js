@@ -5,8 +5,7 @@ function batteryBars(percent) {
 //   return `[${"#".repeat(r)}${".".repeat(5 - r)}]`; 
 
   if(percent===100)return `[#####]`;
-  if(percent>=80) return `[####.]`;
-  
+  else if(percent>=80) return `[####.]`;
   else if(percent>=60) return `[###..]`;
   
   else if(percent>=40) return `[##...]`;
